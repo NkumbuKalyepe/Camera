@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "524658196770",
+    "project_id": "register2025vpt",
+    "storage_bucket": "register2025vpt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524658196770:android:9ae13f84e87df89b9ce57b",
+        "android_client_info": {
+          "package_name": "com.example.cameras2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd7J60yxr-NvF2wfHClxSW49Zv338reWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524658196770:android:7f2d9c3fb23048bd9ce57b",
+        "android_client_info": {
+          "package_name": "com.example.register2025vpt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd7J60yxr-NvF2wfHClxSW49Zv338reWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

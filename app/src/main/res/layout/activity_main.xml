@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- ── Title ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📸 Camera + Firebase"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Take a photo and store it in Firebase Realtime Database"
+            android:textSize="13sp"
+            android:textColor="#546E7A"
+            android:gravity="center"
+            android:layout_marginBottom="28dp" />
+
+        <!-- ── Photo Preview Card ── -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            android:layout_marginBottom="24dp">
+
+            <!-- Placeholder shown before any photo is taken -->
+            <TextView
+                android:id="@+id/tvPlaceholder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="📷\n\nNo photo yet.\nTap 'Take Photo' to begin."
+                android:textSize="16sp"
+                android:textColor="#90A4AE"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:background="#FFFFFF" />
+
+            <!-- ImageView — hidden until a photo is captured -->
+            <ImageView
+                android:id="@+id/ivPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                android:contentDescription="Captured photo" />
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── Upload Status Label ── -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="13sp"
+            android:textColor="#2E7D32"
+            android:textStyle="italic"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ── Progress Bar ── -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:indeterminateTint="#3F51B5"
+            android:layout_marginBottom="12dp" />
+
+        <!-- ── Take Photo Button ── -->
+        <Button
+            android:id="@+id/btnTakePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📷  Take Photo"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3F51B5"
+            android:layout_marginBottom="12dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <!-- ── Upload Button (disabled until photo is taken) ── -->
+        <Button
+            android:id="@+id/btnUploadPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="☁️  Upload to Firebase"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00897B"
+            android:enabled="false"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <!-- ── Footer note ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Images are stored as Base64 in Firebase Realtime Database"
+            android:textSize="11sp"
+            android:textColor="#90A4AE"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
